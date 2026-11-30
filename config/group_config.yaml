@@ -1,0 +1,17 @@
+# 群配置：群标识、角色映射、命名规范、预警阈值
+# 与 config/challenges.yaml 一样由 lsa_C8_demo.py::load_map_yaml 解析
+group_name: AI+X 实验班 · C8 项目组
+group_id: 45678901234@chatroom
+teacher_ids: [T01-Mentor]
+teacher_role: teacher
+# 提交文件命名规范：<代号>_C8_<内容标识>.<ext>，代号即 config/students.csv 的 student_id
+naming_pattern: ^(?P<sid>[A-Za-z0-9]+)_C8_(?P<kind>[A-Za-z0-9]+)
+# 预警阈值
+silent_days: 7
+deadline_warn_days: 3
+low_rate: 0.30
+top_n: 5
+# 数据源优先级：replay（本地 JSONL，默认）/ chatlog（HTTP API）/ wechat_cli（CLI stdout）
+preferred_source: replay
+chatlog_endpoint: http://127.0.0.1:5030/api/v1/chatlog
+wechat_cli_bin: wechat-cli

@@ -1,0 +1,67 @@
+# 挑战定义（来源：CHALLENGE.md + 真实项目执行方案0511.pdf 的 C1-C8 结构）
+# 格式：严格子集 YAML（顶层为 mapping 列表，值支持标量与内联列表），由 lsa_C8_demo.py::load_list_yaml 解析
+# 维护者：lsa ｜ 修订：2026-11-28
+
+- id: C1
+  name_cn: 翻译与本地化
+  name_en: Translation
+  due: 2026-11-12
+  keywords: [翻译, translation, 术语, glossary, 本地化, 译文]
+  extensions: [md, pdf, docx]
+  expected: [main, ai_log, sources]
+
+- id: C2
+  name_cn: 学术论文
+  name_en: Academic Paper
+  due: 2026-11-20
+  keywords: [论文, paper, 摘要, abstract, 参考文献, 综述, 研究方法]
+  extensions: [md, pdf, docx]
+  expected: [main, ai_log, sources]
+
+- id: C3
+  name_cn: 群内参与
+  name_en: Group Participation
+  due: 2026-11-26
+  keywords: [C3, 群内, 讨论, 提问, 回答, 参与度, 发言]
+  extensions: [md, json, txt]
+  expected: [main]
+
+- id: C4
+  name_cn: 技能分享
+  name_en: Skill Sharing
+  due: 2026-12-02
+  keywords: [skill, 技能, SKILL.md, 封装, 可复用, 工作流]
+  extensions: [md, zip, pdf]
+  expected: [main, ai_log]
+
+- id: C5
+  name_cn: GitHub 开源协作
+  name_en: GitHub Collaboration
+  due: 2026-12-09
+  keywords: [github, repo, 仓库, commit, PR, issue, README, 开源]
+  extensions: [md, zip, txt]
+  expected: [main, ai_log, sources]
+
+- id: C6
+  name_cn: Web App 部署
+  name_en: Web App Deployment
+  due: 2026-12-16
+  keywords: [部署, deploy, 上线, 域名, 接口, API, web, 前端]
+  extensions: [md, zip, py]
+  expected: [main, ai_log]
+
+- id: C7
+  name_cn: 内容传播
+  name_en: Content Distribution
+  due: 2026-12-23
+  keywords: [公众号, 传播, 文章, 阅读量, 转发, 视频, 影响力]
+  extensions: [md, pdf, mp4]
+  expected: [main, ai_log]
+
+- id: C8
+  name_cn: 真实项目落地
+  name_en: Real-World Project Execution
+  due: 2026-12-31
+  keywords: [C8, 真实项目, proposal, AAR, 交付, 验收, 落库]
+  extensions: [md, py, zip, pdf]
+  expected: [main, ai_log, sources]

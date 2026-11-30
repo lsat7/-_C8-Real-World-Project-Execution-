@@ -1,0 +1,175 @@
+[
+  {
+    "qa_id": "664e5a56ed4d",
+    "q_msg_id": "m0017",
+    "a_msg_id": "m0018",
+    "question": "请问 README 里必须有的许可证字段是哪个？我写的 MIT 可以吗",
+    "answer": "MIT 可以，README 底部要有 LICENSE 段落并指向 LICENSE 文件，别只写在简介里。",
+    "asker": "S01",
+    "answerer": "S06",
+    "tags": [
+      "C5"
+    ],
+    "quality": 0.8,
+    "ts": "2026-11-17T20:03:00+08:00"
+  },
+  {
+    "qa_id": "d86189a51972",
+    "q_msg_id": "m0021",
+    "a_msg_id": "m0022",
+    "question": "真实项目如果客户中途改需求，proposal 要不要重写？",
+    "answer": "不用重写，加一节“变更记录”，把变更前后的验收标准并列，客户签字确认变更即可。",
+    "asker": "S12",
+    "answerer": "S17",
+    "tags": [
+      "C8"
+    ],
+    "quality": 0.5,
+    "ts": "2026-11-17T20:14:00+08:00"
+  },
+  {
+    "qa_id": "b334f9c0a64c",
+    "q_msg_id": "m0029",
+    "a_msg_id": "m0030",
+    "question": "github 上 fork 之后原仓库更新了，我要怎么同步过来？",
+    "answer": "加一个 upstream remote：git remote add upstream 原仓库地址，然后 fetch + merge，别直接 fork 里改主干。",
+    "asker": "S02",
+    "answerer": "S07",
+    "tags": [
+      "C5",
+      "github"
+    ],
+    "quality": 0.7,
+    "ts": "2026-11-18T20:14:00+08:00"
+  },
+  {
+    "qa_id": "4c182cb17a90",
+    "q_msg_id": "m0031",
+    "a_msg_id": "m0032",
+    "question": "群里的讨论要怎么统计才算有效参与？",
+    "answer": "按有效发言算：提问、回答、资源分享各算 1 次，纯表情和“收到”不计。",
+    "asker": "S13",
+    "answerer": "S01",
+    "tags": [
+      "C3"
+    ],
+    "quality": 0.6,
+    "ts": "2026-11-18T20:25:00+08:00"
+  },
+  {
+    "qa_id": "1a7cc14bcf77",
+    "q_msg_id": "m0044",
+    "a_msg_id": "m0046",
+    "question": "论文的参考文献格式用 GB/T 7714 还是 APA，老师有要求吗？",
+    "answer": "课程统一 GB/T 7714，EndNote 里选 Chinese Std 那个样式就行。",
+    "asker": "S03",
+    "answerer": "S08",
+    "tags": [
+      "C2",
+      "论文"
+    ],
+    "quality": 0.7,
+    "ts": "2026-11-19T20:25:00+08:00"
+  },
+  {
+    "qa_id": "303d0d0cc7ec",
+    "q_msg_id": "m0061",
+    "a_msg_id": "m0062",
+    "question": "摘要写到 300 字会不会超？",
+    "answer": "中文摘要一般 200-300 字，超一点没关系，但关键词必须 3-5 个。",
+    "asker": "S04",
+    "answerer": "S09",
+    "tags": [
+      "C2"
+    ],
+    "quality": 0.6,
+    "ts": "2026-11-20T20:36:00+08:00"
+  },
+  {
+    "qa_id": "e0715d00f073",
+    "q_msg_id": "m0076",
+    "a_msg_id": "m0078",
+    "question": "术语表里的“本体”应该翻 ontology 还是 entity？",
+    "answer": "ontology。entity 是实例层的说法，本体在术语层对应 ontology，术语表里要加一句注释说明。",
+    "asker": "S05",
+    "answerer": "S10",
+    "tags": [
+      "C1"
+    ],
+    "quality": 0.7,
+    "ts": "2026-11-21T20:47:00+08:00"
+  },
+  {
+    "qa_id": "2dee76f463cc",
+    "q_msg_id": "m0087",
+    "a_msg_id": "m0088",
+    "question": "翻译里人名地名要保留原文吗？",
+    "answer": "首次出现保留原文并在括号里给译名，后续统一用译名，术语表里登记。",
+    "asker": "S06",
+    "answerer": "S11",
+    "tags": [
+      "C1",
+      "翻译"
+    ],
+    "quality": 0.5,
+    "ts": "2026-11-22T20:03:00+08:00"
+  },
+  {
+    "qa_id": "930269987a65",
+    "q_msg_id": "m0113",
+    "a_msg_id": "m0114",
+    "question": "技能封装后怎么让别的 agent 自动触发？有没有触发词规范？",
+    "answer": "触发词放在 description 里，用“当用户提到 X/Y/Z 时使用”这种句式，实测比单独列 keywords 命中率高。",
+    "asker": "S08",
+    "answerer": "S13",
+    "tags": [
+      "C4"
+    ],
+    "quality": 0.7,
+    "ts": "2026-11-24T20:25:00+08:00"
+  },
+  {
+    "qa_id": "3233e43adf92",
+    "q_msg_id": "m0127",
+    "a_msg_id": "m0128",
+    "question": "部署到线上之后接口 502，本地是好的，这怎么排查？",
+    "answer": "先看容器日志而不是本地代码，502 多半是上游没起来或者端口没映射，我这边跑通是因为监听在 127.0.0.1 而不是 0.0.0.0。",
+    "asker": "S09",
+    "answerer": "S14",
+    "tags": [
+      "C6",
+      "部署"
+    ],
+    "quality": 0.7,
+    "ts": "2026-11-25T20:36:00+08:00"
+  },
+  {
+    "qa_id": "4f0458a15e66",
+    "q_msg_id": "m0138",
+    "a_msg_id": "m0140",
+    "question": "域名还没备案，能先用临时链接演示吗？",
+    "answer": "可以，临时链接用预览域名就行，答辩当天再换成正式域名，别在 PPT 里写死链接。",
+    "asker": "S10",
+    "answerer": "S15",
+    "tags": [
+      "C6"
+    ],
+    "quality": 0.8,
+    "ts": "2026-11-26T20:47:00+08:00"
+  },
+  {
+    "qa_id": "4222d0057bfa",
+    "q_msg_id": "m0151",
+    "a_msg_id": "m0152",
+    "question": "AAR 里的 ΔR 一定要量化吗，还是写文字就行？",
+    "answer": "要量化，至少写完成项数和计划项数，ΔR 用“计划 8 项 / 完成 6 项 / 差 2 项”这种句式。",
+    "asker": "S11",
+    "answerer": "S16",
+    "tags": [
+      "C8",
+      "aar"
+    ],
+    "quality": 0.7,
+    "ts": "2026-11-27T20:03:00+08:00"
+  }
+]

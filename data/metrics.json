@@ -1,0 +1,37 @@
+{
+  "n": 155,
+  "accuracy": 0.9484,
+  "accuracy_excl_submission": 0.907,
+  "macro_recall": 0.9354,
+  "per_class_recall": {
+    "announcement": 1.0,
+    "social": 0.926,
+    "submission": 1.0,
+    "question": 0.882,
+    "answer": 0.857,
+    "resource": 1.0,
+    "discussion": 0.882
+  },
+  "confusions": [
+    {
+      "gold": "answer",
+      "pred": "social",
+      "n": 2
+    },
+    {
+      "gold": "question",
+      "pred": "social",
+      "n": 2
+    },
+    {
+      "gold": "discussion",
+      "pred": "social",
+      "n": 2
+    },
+    {
+      "gold": "social",
+      "pred": "question",
+      "n": 2
+    }
+  ]
+}

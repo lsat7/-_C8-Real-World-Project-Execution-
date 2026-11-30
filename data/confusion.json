@@ -1,0 +1,22 @@
+[
+  {
+    "gold": "answer",
+    "pred": "social",
+    "n": 2
+  },
+  {
+    "gold": "question",
+    "pred": "social",
+    "n": 2
+  },
+  {
+    "gold": "discussion",
+    "pred": "social",
+    "n": 2
+  },
+  {
+    "gold": "social",
+    "pred": "question",
+    "n": 2
+  }
+]

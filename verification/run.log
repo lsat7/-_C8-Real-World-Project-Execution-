@@ -1,0 +1,32 @@
+[init] graph.db 已重建
+[demo] 生成 155 条消息 → data/messages.jsonl（类型分布 {'text': 84, 'file': 63, 'link': 4, 'image': 4}）
+[bridge] 读入 155 条，新入库 155 条，库内共 155 条（checkpoint=-）
+[classify] 155 条已打标，回复链修正 11 条
+[classify] 分布：{"submission": 69, "social": 31, "question": 17, "discussion": 15, "answer": 12, "resource": 6, "announcement": 5}
+[classify] 准确率 94.8%（含 submission，n=155） / 90.7%（去 submission）/ macro-R 0.935
+[classify] 各类召回：{"announcement": 1.0, "social": 0.926, "submission": 1.0, "question": 0.882, "answer": 0.857, "resource": 1.0, "discussion": 0.882}
+[submissions] 检出 63 条提交记录，矩阵已写入 data/submissions.json
+[qa] 提取 12 组问答对 → data/qa_pairs.json
+[profile] 构建 21 个学生画像
+[report] 周报已生成 → C:\Users\Administrator\WorkBuddy\挑战资料包\C8_lsa\data\class_report.md（预警 3 条）
+[bridge] 读入 0 条，新入库 0 条，库内共 155 条（checkpoint=2026-11-28T19:30:00+08:00）
+[report] 周报已生成 → C:\Users\Administrator\WorkBuddy\挑战资料包\C8_lsa\data\class_report.md（预警 3 条）
+[verify] 16/16 项通过 → verification/acceptance.md
+  PASS  L1-1  从通道提取 ≥100 条群消息  （≥100 / 实测 155）
+  PASS  L1-2  输出符合统一消息模型（必填字段非空）  （0 条缺字段 / 实测 0 条）
+  PASS  L1-3  可区分文本/文件/图片/链接等类型  （≥3 类 / 实测 4 类 ['text', 'file', 'link', 'image']）
+  PASS  L1-4  CLI 可重复运行且幂等（二次 ingest 不新增）  （0 新增 / 实测 0 新增）
+  PASS  L1-5  支持时间范围/增量参数（checkpoint 落库）  （有 checkpoint / 实测 2026-11-28T19:30:00）
+  PASS  L2-1  消息分类准确率（标注集）  （>70% / 实测 94.8% (n=155)）
+  PASS  L2-2  自动检测提交事件  （≥5 / 实测 63）
+  PASS  L2-3  提取有意义的 Q&A 对  （≥10 / 实测 12）
+  PASS  L2-4  消息可关联到具体挑战  （≥60 条 / 实测 107 条）
+  PASS  L2-5  提交完整性校验（缺 AI 日志/拿来说明可识别）  （≥1 条被标缺件 / 实测 22 条）
+  PASS  L3-1  属性图容量：学生 × 挑战  （≥20 × 8 / 实测 20 × 8）
+  PASS  L3-2  属性图节点/边与 7 类关系齐备  （边≥200，关系≥6 类 / 实测 467 边 / 8 类 ['ACTIVE_ON', 'ANSWERED', 'ASKED', 'FOR_CHALLENGE', 'MENTORED', 'SENT', 'SUBMITTED', 'TAGGED_WITH']）
+  PASS  L3-3  自然语言查询可回答的不同问题类型  （≥5 类 / 实测 6 类）
+  PASS  L4-1  预警引擎可触发不同规则  （≥3 类 / 实测 3 类 ['deadline_3d', 'low_rate', 'silent_7d']）
+  PASS  L4-2  周报结构完整（≥5 个维度）  （≥5 节 / 实测 7 节）
+  PASS  L4-3  系统端到端可运行（单命令复现）  （pipeline 可跑通 / 实测 是）
+[test] 用例 11 组，失败 0 组
+  OK 分类器 / 归一化 / 挑战关联 / 配置解析 / 幂等 全部通过
